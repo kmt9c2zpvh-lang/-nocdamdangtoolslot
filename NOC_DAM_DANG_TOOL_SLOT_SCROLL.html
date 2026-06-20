@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NOC DAM DANG TOOL SLOT</title>
+<style>
+body{margin:0;background:#05141a;color:#fff;font-family:Arial}
+.header{text-align:center;padding:15px;font-size:28px;font-weight:bold;color:#d16cff}
+.info{padding:10px}
+.box{background:#ddd;color:#111;padding:10px;border-radius:10px;margin:8px 0;font-weight:bold}
+.games{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:12px}
+.card{border:2px solid #d13cff;border-radius:12px;padding:10px;background:rgba(0,0,0,.35)}
+.title{text-align:center;font-weight:bold;min-height:48px}
+.img{height:90px;border-radius:8px;background:#333;margin:10px 0}
+.bar{height:14px;background:#333;border-radius:20px;overflow:hidden}
+.fill{height:100%;background:#ff2b7a}
+.percent{text-align:right;font-weight:bold;margin-top:5px}
+button{width:100%;padding:8px;border:none;border-radius:8px;background:#ff2b7a;color:white}
+</style>
+</head>
+<body>
+<div class="header">NOC DAM DANG TOOL SLOT</div>
+<div class="info">
+<div class="box">Số xu: 1111890</div>
+<div class="box">Cấp: VIP NHÀ CÁI</div>
+</div>
+
+<div class="games" id="games"></div>
+
+<script>
+const data=[
+["Anubis",85],["Asgardian Trỗi Dậy",20],["Ba Chú Heo Điên",95],
+["Ban Nhạc Hoang Dã",98],["Battleground Royale",76],
+["Bí Ẩn Bảo Tàng",88],["Golden Dragon",67],["Lucky Tiger",91],
+["Treasure Hunt",54],["Mega Spin",82],["Wild West",73],["Fortune Gems",97]
+];
+
+const box=document.getElementById("games");
+data.forEach(g=>{
+ box.innerHTML+=`
+ <div class="card">
+ <div class="title">${g[0]}</div>
+ <div class="img"></div>
+ <div class="bar"><div class="fill" style="width:${g[1]}%"></div></div>
+ <div class="percent">${g[1]}%</div>
+ <button onclick="alert('Dự đoán: '+g[1]+'%')">Dự Đoán</button>
+ </div>`;
+});
+</script>
+</body>
+</html>
